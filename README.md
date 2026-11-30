@@ -99,7 +99,7 @@ flowchart TD
     C -->|No| C2[Cerebras free + OpenRouter free<br/>+10 dollar unlock + ModelScope]
     B -->|Under $30/mo| D{Which harness?}
     D -->|Claude Code| D1[GLM / Kimi / DeepSeek / MiniMax / Qwen<br/>via ANTHROPIC_BASE_URL]
-    D -->|Cursor / Copilot| D2[Cursor Pro $20 / Copilot Pro $10]
+    D -->|Cursor / Copilot| D2[Cursor Premium $30 / Copilot Pro $10]
     D -->|Any / mixed| D3[OpenRouter one key]
     B -->|$100-200/mo| E{All-day heavy use?}
     E -->|Yes, need Opus| E1[Claude Max 5x/20x]
@@ -118,14 +118,14 @@ Skip the analysis paralysis. Find your monthly number, grab the stack.
 | **$0** 🆓 | **GitHub Copilot Free** + **Gemini CLI** | 2,000 completions + 50 premium reqs/mo from Copilot; a generous agentic CLI from Google | Copilot Free in the IDE for autocomplete, Gemini CLI in the terminal for agent runs, [Cursor Hobby](https://cursor.com/pricing) as a third bucket of free Tab completions |
 | **< $10/mo** | **GLM Coding Plan Lite** 💎 ($30/qtr ≈ $10/mo) | ~3× Claude Pro usage; a [native Anthropic-compatible endpoint](https://docs.z.ai/guides/overview/pricing) — drop into Claude Code, Cline, or OpenCode | GLM Lite as your Claude Code driver + stack the free tier on top for overflow |
 | **~$10/mo** | **GitHub Copilot Pro** ($10) | Unlimited completions, $10 of AI Credits, agent mode, model picker — moved to [usage-based credits June 2026](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) | Copilot Pro in-IDE + GLM Lite in-terminal — two frontier-ish drivers for ~$20 total |
-| **~$20/mo** | **Claude Pro** ($20) *or* **Cursor Pro** ($20) | Pro: Claude Code in terminal/web/desktop, [Sonnet 4.6 + Opus 4.6](https://claude.com/pricing). Cursor: unlimited Tab + $20 agent usage + Background Agents | Claude Pro (best raw agent) + Copilot Free for inline autocomplete; or Cursor Pro alone if you live in one editor |
+| **~$20/mo** | **Claude Pro** ($20) *or* **Cursor Premium** ($30) | Pro: Claude Code in terminal/web/desktop, [Sonnet 4.6 + Opus 4.6](https://claude.com/pricing). [Cursor Premium](https://cursor.com/help/account-and-billing/pricing): third-party models at API list price + Cloud Agents (the $8 Plus runs Cursor's own models only) | Claude Pro (best raw agent) + Copilot Free for inline autocomplete; or Cursor Premium alone if you live in one editor |
 | **~$50/mo** | **MiniMax Max** ($50) *or* **GLM Pro** (~$72/mo) **+ Claude Pro** ($20) | A high-volume flat plan (MiniMax ~1000 prompts/5h, or GLM Pro) *plus* native Anthropic quality for the hard stuff | Cheap plan for the grind, Claude Pro reserved for tricky reasoning — best $/throughput on the board |
 | **~$100/mo** | **Claude Max 5x** ($100) | 5× Pro usage, priority access to newest models — the sweet spot for devs who hit Pro limits daily ([Max plan](https://support.claude.com/en/articles/11049741-what-is-the-max-plan)) | Max 5x as the workhorse + GLM Lite ($10) as a cheap overflow lane when you burn the 5x cap |
-| **~$200/mo** | **Claude Max 20x** ($200) *or* **Cursor Ultra** ($200) | Max 20x: 20× Pro, top individual tier. [Cursor Ultra](https://cursor.com/pricing): 20× usage + priority features in a full IDE | Max 20x for terminal-first power users; add Copilot Pro ($10) only if you want a second vendor's models for variety/redundancy |
+| **~$200/mo** | **Claude Max 20x** ($200) *or* **Cursor Ultra** ($200) | Max 20x: 20× Pro, top individual tier. [Cursor Ultra](https://cursor.com/help/account-and-billing/pricing): 50× Plus usage + earliest access in a full IDE | Max 20x for terminal-first power users; add Copilot Pro ($10) only if you want a second vendor's models for variety/redundancy |
 
 **Rules of thumb**
 - **Under $20 and price-sensitive?** GLM Lite is the single best dollar in coding right now — it speaks Anthropic's API, so your Claude Code muscle memory transfers.
-- **One tool, all day?** Pay for the native subscription (Claude Pro, Cursor Pro). Don't fragment.
+- **One tool, all day?** Pay for the native subscription (Claude Pro, Cursor Premium). Don't fragment.
 - **Heavy daily user?** Jump straight to Max 5x — it's cheaper than stacking two $50 plans and far less fiddly.
 - **The pro move at every tier:** one premium driver for hard problems + one cheap/free lane for bulk edits and autocomplete. You rarely need two $20+ subscriptions.
 
@@ -203,7 +203,7 @@ Sorted roughly by value. Prices ~June 2026; **verify before buying**.
 | [ChatGPT Plus](#openai-chatgpt--codex) | first-party | $20/mo | GPT-5.x-Codex | token-credit metered | Codex-native | ⭐4 | Codex #2 agent |
 | [ChatGPT Pro](#openai-chatgpt--codex) | first-party | $100/$200 (5x/20x) | GPT-5.5-Codex | high; dedicated GPU | Codex-native | ⭐4 | |
 | [Claude Max 20x](#anthropic-claude) | first-party | $200/mo | Opus 4.6/4.7 | ~200–900 prompts/5h | CC-native | ⭐4 | power tier |
-| [Cursor Pro / Ultra](#cursor) | bundled | $20 / $200 | all frontier + Auto | $20 / $400 usage pool | Native-only | ⭐4 | Ultra = 2× credit ratio |
+| [Cursor Premium / Ultra](#cursor) | bundled | $30 / $200 | all frontier + Auto | 4× / 50× Plus usage | Native-only | ⭐4 | third-party models at API price |
 | [GitHub Copilot Pro](#github-copilot) | bundled | $10/mo | GPT-5/Claude/Gemini | $10 AI-credits (usage) | Native-only (+ACP) | ⭐4 | free completions 🆓 |
 | [DeepInfra](#deepinfra) | speed/API | pay-go (cheapest OSS) | Kimi/DS/Qwen3-Coder/GLM | balance-bound | CC-native | ⭐5 | 💎✅ cheapest host |
 | [Groq](#groq) | speed/API | pay-go + free | GPT-OSS/Qwen3/Kimi | free RPM/TPM caps | CC-native | ⭐4 | 💎🆓 |
@@ -250,7 +250,7 @@ The direct-from-vendor plans. A subscription authenticates the **vendor's own ha
 Here the plan *is* the product — you buy into the vendor's editor/agent. The 2026 trend: nearly all moved from fixed request counts to **credits / token-metering**, making costs *less* predictable (loud backlash).
 
 ### Cursor
-- **[Cursor](https://cursor.com/pricing)** — Hobby free · **Pro `$20`** · **Pro+ `$60`** 💎 · **Ultra `$200`**. Since June 2025, your plan price = a usage pool at API rates. **Credit ratio improves up-tier**: Pro $20/$20 (1×), Pro+ $60/$70 (1.17×), Ultra $200/$400 (**2×, best**). `Auto` mode is the value key — effectively unlimited, doesn't drain the pool like pinning Claude/MAX does. ⚠️ The June-2025 switch caused a [pricing disaster](https://www.wearefounders.uk/cursors-pricing-disaster-the-full-timeline-of-how-an-ai-coding-darling-burned-its-most-loyal-users/) (HN user: "$350 overage in a week"); CEO apologized + refunded. **Native-only** — can't back Claude Code, and as of Jan 2026 you can't route a Claude sub *into* Cursor either. Best-in-class Tab/Apply. ⭐4
+- **[Cursor](https://cursor.com/pricing)** — Free · **Plus `$8`** · **Premium `$30`** 💎 · **Super `$100`** · **Ultra `$200`** (yearly = 10 months' price). Since 12 Oct 2026 new plans are sold through [The X Subscription](https://x.ai/news/x-subscription); the old Pro $20 / Pro+ $60 / Ultra $200 aren't sold to new customers but keep working for existing subscribers. Plus runs Cursor's own models only; Premium adds third-party models at API list price, with 4× Plus usage, Super 15×, Ultra 50×. `Auto` mode is the value key — effectively unlimited, doesn't drain the pool like pinning Claude/MAX does. ⚠️ The June-2025 switch caused a [pricing disaster](https://www.wearefounders.uk/cursors-pricing-disaster-the-full-timeline-of-how-an-ai-coding-darling-burned-its-most-loyal-users/) (HN user: "$350 overage in a week"); CEO apologized + refunded. **Native-only** — can't back Claude Code, and as of Jan 2026 you can't route a Claude sub *into* Cursor either. Best-in-class Tab/Apply. ⭐4
 
 ### GitHub Copilot
 - **[GitHub Copilot](https://github.com/features/copilot/plans)** — Free 🆓 · **Pro `$10`** · Pro+ `$39` · Max `$100` · Business `$19` · Enterprise `$39`. ⚠️ **Moved to usage-based AI Credits June 1 2026** (1 credit = $0.01); each plan includes a credit pool (Pro=$15, Pro+=$70). **Code completions stay unlimited & free** — completion-only users unaffected. Backlash severe (TechTimes: agentic bills jumped 10×–50×). Best-in-class IDE completions + governance/IP-indemnity for orgs. **Native-only** (escape hatch: Copilot CLI speaks ACP). ⭐4
