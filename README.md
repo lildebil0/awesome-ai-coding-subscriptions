@@ -314,6 +314,11 @@ Fixed monthly or quarterly plans that put a frontier-ish open-weight model behin
 - **[Cerebras Code](#cerebras)** — `$50`/`$200`, flat-rate speed (see [Speed](#speed--fast-inference-providers)).
 - **[OpenCode Go (Zen)](https://opencode.ai/go)** 💎 — `$5` first month then `$10/mo` flat. ~12–14 Chinese open-weight models (GLM-5.1/Kimi/Qwen3.7/DeepSeek V4/MiniMax). First-class in OpenCode. No Claude/GPT. ⭐4
 
+### Coding agent plans (flat-rate open models)
+- **[dl.new](https://dl.new/?utm_source=awesome-ai-coding-subscriptions&utm_medium=listing&utm_campaign=growth-46)** 🆓 — `Free` · `Starter $7/mo` · `Plus $20/mo` · `Max $60/mo`. Models: DeepSeek V4.1 Flash, Kimi K3.1 (Free is DeepSeek only). Limits, weekly (95.5% caching applied): Free 10M DeepSeek tokens, no card · Starter ~62M DeepSeek · Plus ~300M DeepSeek + ~1.5M Kimi · Max ~1B DeepSeek + ~4M Kimi. Hard weekly limits per model with fallback to DeepSeek, no overage charges.
+  Integration: one key, one-line install that sets up your coding agent (Claude Code, OpenCode, Cline and similar): `curl -fsSL dl.new | sh`.
+  *Flat-rate plan for coding agents with a fixed weekly token allowance.* [pricing](https://dl.new/?utm_source=awesome-ai-coding-subscriptions&utm_medium=listing&utm_campaign=growth-46) (verified Dec 1 2026)
+
 ### Niche / cheap-tier flat plans 🇨🇳
 - **[StepFun Step Plan](https://github.com/Alorse/cc-compatible-models)** — `$6.99`–`$99/mo`, 100–5,000 prompts/5h, CC-native. Price undercutter, models less battle-tested. ⭐3
 - **MiMo (Xiaomi)** — `$6`–`$100/mo` credit-based (60M–1.6B), CC-native (`api.xiaomimimo.com`), incl. multimodal Omni. Barely benchmarked. ⭐3
