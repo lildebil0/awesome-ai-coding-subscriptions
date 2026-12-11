@@ -375,6 +375,7 @@ One key across many providers. Pick a router as your **default access layer**.
 - **[Helicone Gateway](https://helicone.ai/pricing)** 🆓 — observability-first (auto logging/tracing/cost), zero markup, free 10k req/mo; subs $79/$799. ⭐3
 - **[CometAPI](https://www.cometapi.com/)** — 500+ models incl. latest proprietary, ~20–40% off official, **dual OpenAI+Anthropic compat**. Prepaid-credit middleman risk. ⭐4
 - **[ElectronHub](https://www.electronhub.ai/pricing)** — 600+ models, weekly credits can exceed cash cost; tight 5–10 RPM on cheap tiers, reseller-trust caveat. ⭐3
+- **[Nexum Router](https://dialagram.me/nexum-router)** — `$25/mo` flat, first week `$5.50`. Models: DeepSeek V4.1 Flash, Qwen 4 Max / 3.8 Max / 3.7 Max, Xiaomi Mimo 2.6 / 2.5 (open models only, no Claude/GPT). Limits: no 5h or weekly window on Qwen and Xiaomi, requests paced per account; DeepSeek V4.1 Flash capped at $5 of usage a day. Integration: OpenAI-compat plus an Anthropic-compat endpoint for Claude Code. *Added by the provider.* [pricing](https://dialagram.me/nexum-router) · [FAQ](https://dialagram.me/faq)
 - **[LiteLLM](https://docs.litellm.ai/)** — the OSS **self-host** standard (free, no markup) — see [integration tricks](#plugging-cheap-plans-into-your-harness). DIY infra, not turnkey. ⭐4
 
 
