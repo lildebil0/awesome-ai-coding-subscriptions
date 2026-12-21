@@ -582,6 +582,7 @@ A different category from the plans above: here you pay for **agent compute**, n
 - **[Devin](https://devin.ai/pricing/)** (Cognition) — Core **$20/mo** (+ ~$2.25/ACU pay-as-you-go), Max **$200/mo**, Teams **$80/mo + $40/seat**. Fully-autonomous async agent with its own VM, browser and editor; runs its in-house **SWE-1.6** model plus frontier models. Billed in **ACUs** (~15 min of work each). Devin 2.0 dropped the entry from $500 → $20. After absorbing Windsurf (June 2026) the IDE relaunched as **Devin Desktop**. native-only + API.
 - **[Cosine Genie](https://cosine.sh/pricing)** 💎 — Free (80 tasks) · Hobby **$20/seat** (5M credits) · Professional **$200/seat** (60M credits). Runs its **own** trained model (Genie 2.1), not a frontier wrapper; ingests a Jira ticket and opens a PR. Topped SWE-bench Verified. Generous free trial for an autonomous agent.
 - **[Qodo](https://www.qodo.ai/pricing/)** (ex-CodiumAI) — Free (250 credits + 30 PR reviews/mo) · Teams **$30/user** (2,500 credits + unlimited PR review). Test-generation + **autonomous PR-review bot** (Qodo Merge) for GitHub/GitLab/Bitbucket — a category nothing else here covers as a flat sub.
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 ### Prompt-to-app builders (build + host)
 
