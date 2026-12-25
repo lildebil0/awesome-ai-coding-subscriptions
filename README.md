@@ -373,6 +373,7 @@ One key across many providers. Pick a router as your **default access layer**.
 <a name="vercel-ai-gateway"></a>
 - **[Vercel AI Gateway](https://vercel.com/docs/ai-gateway/pricing)** 💎🆓 ✅ — **zero markup, even on BYOK.** Native Anthropic-compat (`https://ai-gateway.vercel.sh`) = direct Claude Code + Claude Agent SDK + "Claude Code Max via Gateway". $5/mo free credits refresh indefinitely (stops once you top up). Best pure-economics pick, esp. in the Vercel ecosystem. ⭐4
 - **[Helicone Gateway](https://helicone.ai/pricing)** 🆓 — observability-first (auto logging/tracing/cost), zero markup, free 10k req/mo; subs $79/$799. ⭐3
+- **[MartLLM](https://martllm.com/pricing)** — marketplace where sellers bid per model, so media rates sit under list (Kling 4.5 Preview $0.0096/sec 480p); **dual OpenAI+Anthropic compat**, per-request quoted ceiling. Small text catalogue. Reseller-trust caveat. ⭐3
 - **[CometAPI](https://www.cometapi.com/)** — 500+ models incl. latest proprietary, ~20–40% off official, **dual OpenAI+Anthropic compat**. Prepaid-credit middleman risk. ⭐4
 - **[ElectronHub](https://www.electronhub.ai/pricing)** — 600+ models, weekly credits can exceed cash cost; tight 5–10 RPM on cheap tiers, reseller-trust caveat. ⭐3
 - **[LiteLLM](https://docs.litellm.ai/)** — the OSS **self-host** standard (free, no markup) — see [integration tricks](#plugging-cheap-plans-into-your-harness). DIY infra, not turnkey. ⭐4
